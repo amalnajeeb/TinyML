@@ -1,0 +1,10 @@
+10:35:27 **** Incremental Build of configuration Debug for project Dummy ****
+make -j12 all 
+arm-none-eabi-size  Dummy.elf 
+   text	   data	    bss	    dec	    hex	filename
+   6740	     12	   1572	   8324	   2084	Dummy.elf
+Finished building: default.size.stdout
+ 
+
+10:35:27 Build Finished. 0 errors, 0 warnings. (took 216ms)
+
