@@ -1,21 +1,25 @@
-11:12:10 **** Incremental Build of configuration Debug for project Button_Example ****
+14:49:18 **** Incremental Build of configuration Debug for project IMU_Acquisition ****
 make -j12 all 
 arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L4S5xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
-arm-none-eabi-gcc -o "Button_Example.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\TInyML_Workspace\TinyML\STM32\Button_Example\STM32L4S5VITX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Button_Example.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
-Finished building target: Button_Example.elf
+../Core/Src/main.c: In function '_write':
+../Core/Src/main.c:295:1: warning: control reaches end of non-void function [-Wreturn-type]
+  295 | }
+      | ^
+arm-none-eabi-gcc -o "IMU_Acquisition.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\TInyML_Workspace\TinyML\STM32\IMU_Acquisition\STM32L4S5VITX_FLASH.ld" --specs=nosys.specs -Wl,-Map="IMU_Acquisition.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: IMU_Acquisition.elf
  
-arm-none-eabi-size  Button_Example.elf 
-arm-none-eabi-objdump -h -S Button_Example.elf  > "Button_Example.list"
+arm-none-eabi-size  IMU_Acquisition.elf 
+arm-none-eabi-objdump -h -S IMU_Acquisition.elf  > "IMU_Acquisition.list"
    text	   data	    bss	    dec	    hex	filename
-   6888	     12	   1572	   8472	   2118	Button_Example.elf
+  41828	    468	   2156	  44452	   ada4	IMU_Acquisition.elf
 Finished building: default.size.stdout
  
-Finished building: Button_Example.list
+Finished building: IMU_Acquisition.list
  
-11:12:15 **** Incremental Build of configuration Debug for project Button_Example ****
+14:49:24 **** Incremental Build of configuration Debug for project IMU_Acquisition ****
 make -j12 all 
-arm-none-eabi-size  Button_Example.elf 
+arm-none-eabi-size  IMU_Acquisition.elf 
    text	   data	    bss	    dec	    hex	filename
-   6888	     12	   1572	   8472	   2118	Button_Example.elf
+  41828	    468	   2156	  44452	   ada4	IMU_Acquisition.elf
 Finished building: default.size.stdout
  

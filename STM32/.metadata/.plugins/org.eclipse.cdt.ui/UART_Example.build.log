@@ -1,0 +1,21 @@
+14:29:12 **** Incremental Build of configuration Debug for project UART_Example ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L4S5xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function '_write':
+../Core/Src/main.c:253:1: warning: control reaches end of non-void function [-Wreturn-type]
+  253 | }
+      | ^
+arm-none-eabi-gcc -o "UART_Example.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\TInyML_Workspace\TinyML\STM32\UART_Example\STM32L4S5VITX_FLASH.ld" --specs=nosys.specs -Wl,-Map="UART_Example.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: UART_Example.elf
+ 
+arm-none-eabi-size  UART_Example.elf 
+arm-none-eabi-objdump -h -S UART_Example.elf  > "UART_Example.list"
+   text	   data	    bss	    dec	    hex	filename
+  36900	    468	   2052	  39420	   99fc	UART_Example.elf
+Finished building: default.size.stdout
+ 
+Finished building: UART_Example.list
+ 
+
+14:29:13 Build Finished. 0 errors, 1 warnings. (took 1s.128ms)
+
