@@ -1,0 +1,10 @@
+12:27:27 **** Incremental Build of configuration Debug for project Nano_Acquisition ****
+make -j12 all 
+arm-none-eabi-size  Nano_Acquisition.elf 
+   text	   data	    bss	    dec	    hex	filename
+  52320	    488	  11768	  64576	   fc40	Nano_Acquisition.elf
+Finished building: default.size.stdout
+ 
+
+12:27:28 Build Finished. 0 errors, 0 warnings. (took 303ms)
+

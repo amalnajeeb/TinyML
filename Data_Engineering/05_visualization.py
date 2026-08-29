@@ -6,13 +6,13 @@ df = pd.read_csv("../Datasets/dataset.csv")
 
 # Plot accelerometer signals
 plt.figure(figsize=(12,5))
-plt.plot(df["Ax"], label="ax")
-plt.plot(df["Ay"], label="ay")
-plt.plot(df["Az"], label="az")
+plt.plot(df["Gx"], label="ax")
+plt.plot(df["Gy"], label="ay")
+plt.plot(df["Gz"], label="az")
 
-plt.title("Accelerometer Signals")
+plt.title("Gyroscope Signals")
 plt.xlabel("Sample Number")
-plt.ylabel("Acceleration")
+plt.ylabel("Positon")
 plt.legend()
 plt.grid(True)
 

@@ -1,7 +1,9 @@
 LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/arch=x86_64
 LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/name=Local
 LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/os=win32
-configDescList=org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:LED_blink Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Dummy,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Button_Example,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:UART_Example,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:MPU_6050_Example,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:IMU_Acquisition
+configDescList=org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:LED_blink Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Dummy,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Button_Example,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:UART_Example,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:MPU_6050_Example,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:IMU_Acquisition,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:IMU_MLP_Inference_XTest,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:IMU_MLP_Inference_RealTime,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Nano_Acquisition
 eclipse.preferences.version=1
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Button_Example/activeLaunchMode=run
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Button_Example/activeLaunchTarget=null\:---
 org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:LED_blink\ Debug/activeLaunchMode=run
 org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:LED_blink\ Debug/activeLaunchTarget=null\:---
